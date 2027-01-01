@@ -1,0 +1,7 @@
+start_frame,end_inclusive,action,contact,camera,sound,verify
+0,71,Reach,Approach handle,Establish boots and signal,Air,Show intent
+72,183,Strain,Hold both gloves,Push in then return,Metal creak,Check right crop
+184,233,Pull,Lock grip,Follow recoil,Latch snap,Check face and heels
+234,301,Reveal,Maintain grip,Widen to blade,Bell,Check causal order
+302,390,Release,Separate hands,Hold train crossing,Wheel impacts,Check clearance
+391,449,Smile,Relax shoulders,End hold,Fade,Check final frame

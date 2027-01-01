@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.553",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "remotion": "4.0.553",
+    "three": "0.180.0"
+  },
+  "name": "signal-short",
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "studio": "remotion studio index.jsx",
+    "render": "remotion render index.jsx Signal silent.mp4 --gl=angle --concurrency=2 --crf=16 --jpeg-quality=96",
+    "finish": "python sound.py && ffmpeg -n -v error -i silent.mp4 -i foley.wav -c:v copy -c:a aac -b:a 192k -movflags +faststart Signal.mp4",
+    "review": "python shot_review.py Signal.mp4 frames.jpg 0 51 72 113 166 207 233 266 319 352 399 449"
+  }
+}
