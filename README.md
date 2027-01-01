@@ -1,4 +1,8 @@
 # Signal Short
+ 
+
+https://github.com/user-attachments/assets/020b10b2-ab0f-4e29-8204-6b81ebcf465b
+
 
 A railway worker pulls a jammed lever. The semaphore lifts, an express passes, and the worker finally smiles. This complete 15-second example uses procedural Three.js geometry, Remotion frame timing and original synthesized sound effects.
 
